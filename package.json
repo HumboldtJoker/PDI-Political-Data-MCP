@@ -1,0 +1,34 @@
+{
+  "name": "@politicaldata/mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for accessing PoliticalData.com API",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "politicaldata-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "political-data",
+    "api",
+    "legislators",
+    "congress"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  }
+}
